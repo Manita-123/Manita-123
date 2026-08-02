@@ -1,5 +1,146 @@
-# 💫 About Me:
-### 👋 Hi, I'm Manita Kumari<br><br>🌱 **I'm currently working on**<br>- Building responsive and scalable Frontend applications using **React.js, JavaScript, HTML5, CSS3, and Bootstrap**<br>- Strengthening my **Java Full Stack Development** skills through hands-on projects<br>- Improving problem-solving skills with **Data Structures & Algorithms (Java)**<br><br>🤝 **I'm looking to collaborate on**<br>- Open Source Frontend and Java projects<br>- React.js applications and UI/UX-focused web development<br>- Real-world projects where I can contribute and continue learning<br><br>💬 **I'm looking for help with**<br>- Advanced React.js concepts and performance optimization<br>- Java Backend development (Spring Boot & REST APIs)<br>- Best practices for writing production-ready, scalable applications<br><br>📚 **I'm currently learning**<br>- Java Full Stack Development (Spring Boot, REST APIs, MySQL)<br>- Advanced React.js and State Management<br>- Data Structures & Algorithms using Java<br>- GitHub collaboration and Open Source contributions<br><br>💡 **Ask me about**<br>- HTML5, CSS3, JavaScript (ES6+)<br>- React.js<br>- Responsive Web Design<br>- Bootstrap<br>- Git & GitHub<br>- Frontend Project Development<br><br>⚡ **Fun fact**<br>- I enjoy turning Figma designs into fully responsive websites and continuously challenge myself by building projects that solve real-world problems.
+# Hi there 👋, I'm Manita Kumari
+
+## 🚀 About Me
+
+I'm a **Computer Science Engineering graduate** passionate about building modern, responsive, and user-friendly web applications. I enjoy turning ideas into real-world projects using **JavaScript, React, and the MERN Stack** while continuously improving my problem-solving and software development skills.
+
+* 🎓 B.Tech in Computer Science Engineering
+* 💻 Interested in Frontend & Full Stack Development
+* 🌱 Currently learning React, MERN Stack, Java, and Data Structures & Algorithms
+* 🔍 Looking for Software Developer and Frontend Developer opportunities
+* ⚡ Passionate about clean UI, responsive design, and creating practical projects
+
+---
+
+## 🛠️ Technical Skills
+
+### Languages
+
+* Java
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+
+### Frontend
+
+* React
+* Bootstrap 5
+* Responsive Web Design
+* Flexbox
+* CSS Grid
+
+### Backend
+
+* Node.js
+* Express.js
+
+### Database
+
+* MongoDB
+* Mongoose
+
+### Tools & Technologies
+
+* Git
+* GitHub
+* VS Code
+* Figma
+* REST APIs
+* Postman
+
+### Currently Learning
+
+* Advanced React
+* MERN Stack Development
+* Data Structures & Algorithms
+* Software Design Principles
+
+---
+
+## 💼 Professional Experience
+
+Although I am a **fresher**, I have developed practical experience by building multiple real-world projects that strengthened my skills in:
+
+* Responsive Web Development
+* UI Implementation from Figma Designs
+* API Integration
+* JavaScript Programming
+* Git & GitHub Workflow
+* Debugging and Problem Solving
+* Clean and Maintainable Code
+* Team Collaboration through Version Control
+
+---
+
+## 🌟 Featured Projects
+
+### 🎬 Movie Search Application
+
+* Built using React and REST APIs.
+* Search movies instantly with a responsive interface.
+* Implemented component-based architecture and API integration.
+
+### 🌦️ Weather Application
+
+* Fetches live weather data using APIs.
+* Optimized API requests with caching techniques.
+* Responsive design with clean UI.
+
+### 🛒 E-Commerce Website
+
+* Responsive shopping website built with HTML, CSS, JavaScript, jQuery, and Bootstrap.
+* Interactive product sections and modern user interface.
+* Focused on responsive layouts and user experience.
+
+### 💰 Expense Tracker
+
+* Track income and expenses.
+* Dynamic updates using JavaScript.
+* Simple and intuitive user interface.
+
+### ❓ Quiz Application
+
+* Randomized questions with timer.
+* Interactive score calculation.
+* Built using HTML, CSS, and JavaScript.
+
+### 🌐 Personal Portfolio
+
+* Showcases projects, skills, certifications, and contact information.
+* Designed with modern responsive UI principles.
+
+---
+
+## 🏆 Certifications & Achievements
+
+* Frontend Web Development Training
+* Java Programming Courses
+* Multiple Web Development Projects Published on GitHub
+* 10+ Personal Web Development Projects
+* Continuously improving through hands-on learning and project-based practice
+
+---
+
+## 📈 Current Goals
+
+* Master React and the MERN Stack
+* Strengthen Data Structures & Algorithms
+* Contribute to Open Source
+* Build production-ready full-stack applications
+* Secure a Software Developer role
+
+---
+
+## 📫 Connect With Me
+
+* GitHub: **https://github.com/Manita-123**
+* Portfolio: **https://manita-123.github.io/Portfolio/**
+
+---
+
+## 💡 Fun Fact
+
+* I enjoy turning Figma designs into fully responsive websites and continuously challenge myself by building projects that solve real-world problems.
 
 
 ## 🌐 Socials:
